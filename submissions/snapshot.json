@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:51:09Z",
+  "generated_at": "2026-12-17T09:05:32Z",
   "installation_id": "9ce9ca24-a5e0-4842-ad7a-1af6ff55f5ae",
   "integrity_flags": [],
-  "log_head_hash": "7ac80da168b9a96f2c953df36cab4e978cf8ab28276adc4488bfaf6ad461c191",
-  "log_head_seq": 58,
-  "previous_commit": "faf67ee431498bb816127b1ab64ceaf3bd53f4dc",
-  "previous_snapshot_hash": "9eba27103bb7f590dec236da85549692f6848aa9de4c36222882facc2a0a3928",
+  "log_head_hash": "2073c7c17a99b2a5b12d0c5f05fba05154e10e85988860abe84cbb76d661fe23",
+  "log_head_seq": 59,
+  "previous_commit": "983ed35431f75a902c1cdee1b09ac7d26ea9b4a5",
+  "previous_snapshot_hash": "31bccb4a790b4c78d4ea66c9499b45275c80db95b747763c7c8bc8185f2366f5",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "a79b281d-7215-4021-8a7f-53dda45ee03f",
+  "snapshot_id": "1ec3638e-c55a-4148-853d-d6b35099241f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -420,12 +420,15 @@
           },
           {
             "activity_id": "m3-unique-list",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 11,
+        "activities_passed": 12,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -737,7 +740,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 227
+    "xp_total": 233
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -749,6 +752,7 @@
     "work/m2-encapsulation/m2-temperature.py",
     "work/m3-inheritance/m3-fix-super.py",
     "work/m3-inheritance/m3-mixin.py",
-    "work/m3-inheritance/m3-payroll.py"
+    "work/m3-inheritance/m3-payroll.py",
+    "work/m3-inheritance/m3-unique-list.py"
   ]
 }
