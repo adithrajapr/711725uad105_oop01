@@ -3,8 +3,10 @@ class Library:
         self.name = name
         self._items = []
 
+
     def add(self, item):
         self._items.append(item)
+
 
     def find(self, title):
         for item in self._items:
@@ -12,8 +14,21 @@ class Library:
                 return item
         return None
 
+
     def report(self):
         lines = [f"{self.name}:"]
         for item in self._items:
             lines.append(f"- {item.describe()}, {item.loan_days()} days")
         return "\n".join(lines)
+
+
+    def __len__(self):
+        return len(self._items)
+
+
+    def __contains__(self, title):
+        return self.find(title) is not None
+
+
+    def __iter__(self):
+        return iter(self._items)
